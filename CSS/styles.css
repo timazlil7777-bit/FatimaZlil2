@@ -1,0 +1,254 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+}
+
+.body1 {
+  background-color: #fdf6f9;
+   color: #585050; 
+    /*المسافة بين الخطوط  */
+  line-height: 1.6;
+   
+}
+.body2.dark {
+  background: #222;
+  color: #fff;
+}
+
+
+
+.body2.dark button {
+  background: #555;
+  color: #fff;
+}
+
+.header1 {
+  background: linear-gradient(135deg, #d16ba5, #c777b9, #ba83ca);
+  color: #454141;
+  padding: 20px 0;
+  text-align: center;
+   
+}
+
+.h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+nav ul {
+  /* يعني مابش رمز جمب اللسته */
+  list-style: none;
+/* مرن */
+  display: flex;
+  justify-content: center;
+  /* اذا المساحة ما تكفيش تنزل سطر جديد */
+  flex-wrap: wrap;
+  /* المسافة بين العناصر */
+  gap: 15px;
+}
+
+.nav1 ul {
+  /* يعني مابش رمز جمب اللسته */
+  list-style: none;
+/* مرن */
+  display: none;
+  padding: 0;
+  justify-content: center;
+  /* اذا المساحة ما تكفيش تنزل سطر جديد */
+  flex-wrap: wrap;
+  /* المسافة بين العناصر */
+  gap: 15px;
+}
+.nav1 ul.open{
+  display: block;
+}
+
+nav ul li {
+  display: inline-block;
+}
+
+nav ul li a {
+  /* يبعد الخط تحت الرابط */
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  padding: 8px 14px;
+  /* يخلي الزوايا دائرية */
+  border-radius: 8px;
+  /* مرونة تغيير اللون */
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background: rgba(73, 67, 67, 0.25);
+  color: #d7d7ce;
+}
+
+
+.main1 {
+  padding: 30px;
+  text-align: center;
+  max-width: 100%;
+  height: auto;
+  
+}
+
+
+.section1 {
+  margin-bottom: 40px;
+  text-align: center;
+}
+section img {
+    max-width: 20%;
+    height: auto;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+
+section h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #8e44ad;
+}
+
+section p {
+  font-size: 16px;
+  margin: 10px;
+}
+
+
+section img {
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+section img:hover {
+  transform: scale(1.05);
+}
+
+
+button {
+  margin-top: 10px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+  transform: scale(1.05);
+}
+
+
+.footer1 {
+  background: #c777b9;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+  border-radius: 20px;
+  
+}
+.ul {
+    list-style: none;
+    padding: 0;
+}
+
+.ul li {
+    background: #f3e5f5; 
+    margin: 1rem 0;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.ul li:hover {
+    transform: translateX(10px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+form {
+    background: linear-gradient(145deg, #ffe6f5, #f2e6ff);
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+     margin: 50px auto;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #cfa3ff;
+    outline: none;
+}
+
+form button {
+    width: 100%;
+    background: linear-gradient(90deg, #ff99b3, #cfa3ff);
+    border: none;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1.1em;
+}
+
+form button:hover {
+    background: linear-gradient(90deg, #ff80a0, #b085ff);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column; 
+    gap: 10px; 
+  }
+
+  .main1, .section1 {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  section img {
+    width: 100%;
+    height: auto; 
+  }
+
+  .h1 {
+    font-size: 22px;
+  }
+
+  section h2 {
+    font-size: 20px;
+  }
+
+  section p {
+    font-size: 14px;
+  }
+}
